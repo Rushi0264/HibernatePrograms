@@ -35,5 +35,8 @@
 
         <mapping class="org.example.studentRecord.Student"/>
 
+        <mapping class="org.example.employeeRecord.Employee"/>
+
+
     </session-factory>
 </hibernate-configuration>
